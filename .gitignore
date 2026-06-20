@@ -1,0 +1,35 @@
+# Compiled object files
+*.thinlink.bc
+*.o
+*.obj
+*.gch
+*.pch
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+sudoku_solver
+
+# IDE folders
+.vscode/
+.vs/
+.idea/
+cmake-build-*/
+out/
+build/
